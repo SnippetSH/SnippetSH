@@ -10,7 +10,7 @@
 
   <br />
   
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SnippetSH&layout=tokyonight)  
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SnippetSH&layout=compact&theme=tokyonight)  
 
 </div>
 
