@@ -5,12 +5,10 @@
 </div>
 
 <div align="center">
-  
-![Anurag's github stats](https://github-readme-stats.vercel.app/api?username=SnippetSH&theme=tokyonight)  
 
   <br />
   
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SnippetSH&layout=compact&theme=tokyonight)  
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=SnippetSH&layout=compact&theme=tokyonight)  
 
 </div>
 
